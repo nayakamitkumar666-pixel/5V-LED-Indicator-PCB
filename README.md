@@ -137,9 +137,23 @@ The Gerber and drill files were loaded together in KiCad Gerber Viewer for visua
 - Resolve or document the J1 symbol/footprint-filter warning.
 - Verify physical package dimensions, polarity and connector pin mapping.
 - Review track widths, clearances, annular rings and fabrication tolerances against the chosen board house rules.
-- Add actual schematic, PCB-layout and 3D-view screenshots to `docs/images/`.
 - Fabricate the PCB and document measured electrical results.
 
 ## Licence
 
 The hardware design source in this repository is licensed under **CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0)**. See [`LICENSE`](LICENSE). The licence text is included verbatim. This project is not endorsed by CERN.
+---
+
+## Project Gallery
+
+### Circuit Schematic
+![5V LED Indicator Schematic](docs/images/schematic.png)
+
+### PCB Layout
+![PCB Layout](docs/images/pcb-layout.png)
+
+### 3D PCB Rendering
+![3D PCB View](docs/images/pcb-3d-view.png)
+
+### Gerber Manufacturing View
+![Gerber Verification](docs/images/gerber-view.png)
