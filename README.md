@@ -71,10 +71,11 @@ These are CAD footprints, not manufacturer part numbers or proof of physical fit
 ## Circuit calculation (illustrative)
 
 For a nominal 5V supply, an assumed LED forward voltage of 2.1V and a 1kΩ series resistor:
+Estimated LED current:
 
-\[
-I pprox rac{5.0 - 2.1}{1000} = 2.9\,	ext{mA}
-\]
+I = (5.0 V - 2.1 V) / 1000 ohms
+  = 0.0029 A
+  = 2.9 mA
 
 This is an illustrative estimate only. Actual forward voltage and current depend on the chosen LED, its operating point and supply tolerance. Select the final resistor and LED from verified datasheets and confirm the desired brightness.
 

@@ -1,10 +1,11 @@
-# Project images
+# Project Images
 
-Add genuine screenshots from this KiCad project here before finalising the portfolio presentation. Recommended files:
+This directory contains actual KiCad screenshots
+from the 5V LED Indicator PCB project.
 
-- `schematic.png` — full schematic editor view.
-- `pcb-layout.png` — top-down PCB editor view with board outline and routing.
-- `pcb-3d.png` — KiCad 3D Viewer image.
-- `gerber-review.png` — Gerber Viewer showing all six Gerber layers and both drill files.
+- schematic.png — Circuit schematic
+- pcb-layout.png — 2D PCB layout
+- pcb-3d-view.png — 3D PCB rendering
+- gerber-view.png — Manufacturing layer review
 
-Do not substitute generic stock images for actual project evidence. The repository README can link to these images once they have been added.
+These images are referenced in the main README.
