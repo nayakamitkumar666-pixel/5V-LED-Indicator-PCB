@@ -1,0 +1,4 @@
+"Reference","Qty","Value","Footprint"
+"D1","1","LED","LED_THT:LED_D5.0mm"
+"J1","1","5V_INPUT","TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+"R1","1","1k","Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"

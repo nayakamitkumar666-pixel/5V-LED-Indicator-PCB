@@ -41,3 +41,10 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Keep the exported project BOM in Git
+!bom/
+!bom/*.csv
+
+# macOS Finder metadata
+.DS_Store
